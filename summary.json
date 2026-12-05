@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T16:12:02.502318",
+  "last_updated": "2026-12-05T16:28:48.123153",
   "total_downloads": 20409,
   "versions": {
     "1.0.2": 449,
@@ -33,6 +33,6 @@
     "1.8.0": 604,
     "1.8.1": 3682
   },
-  "daily_change": 77,
-  "growth_percentage": 0.3787133582530002
+  "daily_change": 0,
+  "growth_percentage": 0.0
 }
