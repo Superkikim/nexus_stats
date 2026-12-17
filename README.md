@@ -6,8 +6,8 @@ Automated tracking and analysis of download statistics for the Nexus AI Chat Imp
 
 ## 🎯 Current Stats
 
-![Downloads](https://img.shields.io/badge/Total%20Downloads-21,077-blue)
-![Daily Growth](https://img.shields.io/badge/Daily%20Growth-0-yellow)
+![Downloads](https://img.shields.io/badge/Total%20Downloads-21,137-blue)
+![Daily Growth](https://img.shields.io/badge/Daily%20Growth-+60-brightgreen)
 
 > Stats are updated daily at 9:00 AM Paris time via GitHub Actions.
 
